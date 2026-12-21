@@ -36,7 +36,7 @@
   </developers>
 
   <properties>
-    <clojure.version>1.12.8</clojure.version>
+    <clojure.version>1.13.0-alpha12</clojure.version>
   </properties>
 
   <dependencies>
