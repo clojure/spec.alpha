@@ -1,5 +1,9 @@
 # Change Log for spec.alpha
 
+## Version 0.6.254 on Dec 21, 2026
+
+* Update parent pom and Clojure dep to 1.12.8
+
 ## Version 0.6.249 on Jan 2, 2026
 
 * Update parent pom and Clojure dep to 1.12.4
