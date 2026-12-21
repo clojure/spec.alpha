@@ -24,7 +24,7 @@
   <parent>
     <groupId>org.clojure</groupId>
     <artifactId>pom.contrib</artifactId>
-    <version>1.4.5</version>
+    <version>1.4.6</version>
   </parent>
 
   <developers>
