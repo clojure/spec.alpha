@@ -14,7 +14,7 @@
   Rationale: https://clojure.org/about/spec
   Guide: https://clojure.org/guides/spec"}
   clojure.spec.alpha
-  (:refer-clojure :exclude [+ * and assert or cat def keys merge])
+  (:refer-clojure :exclude [+ * and assert or cat def keys merge regex?])
   (:require [clojure.walk :as walk]
             [clojure.spec.gen.alpha :as gen]
             [clojure.string :as str]))
