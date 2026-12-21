@@ -10,8 +10,8 @@ jobs:
     strategy:
       matrix:
         os: [ubuntu-latest] # macOS-latest, windows-latest]
-        java-version: ["8", "11", "17"]
-        clojure-version: ["1.10.3", "1.11.1"]
+        java-version: ["17","21","25"]
+        clojure-version: ["1.12.8", "1.13.0-alpha12"]
     runs-on: ${{ matrix.os }}
     steps:
     - uses: actions/checkout@v3
