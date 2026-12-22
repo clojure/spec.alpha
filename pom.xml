@@ -42,7 +42,7 @@
       Disable reproducible builds which sets the clj and class files all to the same timestamp.
       Due to how spec is loaded, this can lead to double loading before Clojure 1.13.
       https://maven.apache.org/guides/mini/guide-reproducible-builds.html -->
-    <project.build.outputTimestamp>X</project.build.outputTimestamp>
+    <project.build.outputTimestamp>${git.commit.time}</project.build.outputTimestamp>
   </properties>
 
   <dependencies>
