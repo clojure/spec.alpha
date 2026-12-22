@@ -1,11 +1,23 @@
 # Change Log for spec.alpha
 
+## Version 0.6.267 on Dec 22, 2026
+
+* Set Clojure dep back to 1.12.8
+* Prevent reproducible builds, which creates problematic jars for spec loading on Clojure 1.12
+
+## Version 0.6.263 on Dec 21, 2026
+
+* DO NOT USE - broken on Clojure 1.12
+* Exclude new regex? from core in 1.13
+
 ## Version 0.6.258 on Dec 21, 2026
 
+* DO NOT USE - broken on Clojure 1.12
 * Update Clojure dep to 1.13.0-alpha12
 
 ## Version 0.6.254 on Dec 21, 2026
 
+* DO NOT USE - broken on Clojure 1.12
 * Update parent pom and Clojure dep to 1.12.8
 
 ## Version 0.6.249 on Jan 2, 2026
